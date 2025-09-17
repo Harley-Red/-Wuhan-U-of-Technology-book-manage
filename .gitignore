@@ -1,0 +1,45 @@
+# Node
+node_modules/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Env
+.env
+.env.*.local
+
+# Mac
+.DS_Store
+
+# Log files
+*.log
+
+# Local build
+*.local
+
+# Coverage
+coverage/
+
+# TypeScript
+*.tsbuildinfo
+
+# Optional: OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Optional: VS Code settings
+.vscode/
+
+.yarn/
